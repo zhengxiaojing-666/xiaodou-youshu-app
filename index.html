@@ -16,6 +16,37 @@
   <link rel="apple-touch-icon" href="/xiaodou-youshu-app/apple-touch-icon.png" />
   <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-CBW_xzgM.js"></script>
   <link rel="stylesheet" crossorigin href="/xiaodou-youshu-app/assets/index-BIhmdaU4.css">
+  <style id="mobile-input-fix">
+    html, body { max-width: 100%; overflow-x: hidden; }
+    input, textarea, select { font-size: 16px !important; }
+    .overlay {
+      top: var(--xd-view-top, 0px);
+      bottom: auto;
+      height: var(--xd-view-height, 100dvh);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+    .sheet {
+      min-width: 0;
+      max-height: var(--xd-view-height, 100dvh);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+  </style>
+  <script>
+    (() => {
+      const viewport = window.visualViewport;
+      const update = () => {
+        document.documentElement.style.setProperty('--xd-view-height', `${viewport?.height || window.innerHeight}px`);
+        document.documentElement.style.setProperty('--xd-view-top', `${viewport?.offsetTop || 0}px`);
+      };
+      update();
+      viewport?.addEventListener('resize', update);
+      viewport?.addEventListener('scroll', update);
+      window.addEventListener('orientationchange', update);
+    })();
+  </script>
 </head>
 <body>
   <div id="root"></div>
