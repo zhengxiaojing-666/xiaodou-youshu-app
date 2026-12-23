@@ -47,6 +47,14 @@
       window.addEventListener('orientationchange', update);
     })();
   </script>
+  <script id="restore-original-ledger">
+    try {
+      if (localStorage.getItem('xd-ledger-id') === '31f9eb45-6dce-4fe6-aca1-6db6cead5e83'
+          && localStorage.getItem('xd-access-token')) {
+        localStorage.setItem('xd-ledger-id', 'c41d8206-7bed-4260-9fd0-7fe2c8447a43');
+      }
+    } catch {}
+  </script>
 </head>
 <body>
   <div id="root"></div>
