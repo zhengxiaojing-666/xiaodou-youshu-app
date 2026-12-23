@@ -14,7 +14,7 @@
   <link rel="manifest" href="/xiaodou-youshu-app/manifest.webmanifest" />
   <link rel="icon" href="/xiaodou-youshu-app/icon-192.png" sizes="192x192" type="image/png" />
   <link rel="apple-touch-icon" href="/xiaodou-youshu-app/apple-touch-icon.png" />
-  <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-recovery-v1.js"></script>
+  <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-devices-v1.js"></script>
   <link rel="stylesheet" crossorigin href="/xiaodou-youshu-app/assets/index-BIhmdaU4.css">
   <style id="mobile-input-fix">
     html, body { max-width: 100%; overflow-x: hidden; }
@@ -127,6 +127,37 @@
 .xd-code code{font-size:17px;display:block;line-height:1.65;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;margin:10px 0}
 .xd-recovery button:disabled{opacity:.6}
 .xd-recovery [role=alert]{margin-top:12px;line-height:1.6}
+</style>
+<style id="device-management">
+.xd-devices,.xd-member-id{margin:20px 0 0}
+.xd-devices{padding:5px 18px;font-size:14px;overflow-wrap:anywhere}
+.xd-devices button{background:none;border:0;min-height:44px;font-size:13px;padding:0 8px;touch-action:manipulation}
+.xd-devices button:disabled{opacity:.6}
+.xd-devices .xd-devices-toggle{display:flex;width:100%;padding:0;align-items:center;gap:8px;min-height:54px;color:#51464a;text-align:left}
+.xd-devices-toggle svg{color:#667e60;flex:none}
+.xd-devices-toggle strong{font-size:16px;white-space:nowrap;font-weight:600}
+.xd-devices-toggle small{margin-left:auto;font-size:12px;color:#806c69}
+.xd-devices-toggle span{font-size:16px;color:#806c69}
+.xd-device-bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.xd-devices p,.xd-member-id{font-size:12px;line-height:1.65;color:#796563}
+.xd-member-id{font-size:13px;text-align:right;margin-bottom:-10px}
+.xd-devices p{margin:2px 0 12px}
+.xd-devices ul{margin:0;list-style:none;padding:0}
+.xd-device-row{border-top:1px solid #f1ded5;padding:12px 0 16px}
+.xd-device-row .xd-device-bar{min-height:38px}
+.xd-device-row strong{color:#51464a;font-size:14px;font-weight:600}
+.xd-here,.xd-device-ok{color:#486441;background:#edf3e8;border-radius:12px;padding:5px 10px;font-size:12px}
+.xd-device-ok{margin:8px 0;padding:10px 12px}
+.xd-eject,.xd-here{flex:none}
+.xd-devices .xd-eject{color:#9e4d39}
+.xd-devices .xd-refresh{color:#536c58}
+.xd-device-meta,.xd-device-date{font-size:12px;line-height:1.7;color:#7c6864}
+.xd-device-meta{margin-bottom:6px;color:#61524f}
+.xd-check-device{background:#fff4ed;border-radius:16px;padding:14px;margin-top:12px}
+.xd-check-device p{margin-top:6px}
+.xd-devices .xd-confirm{border-radius:22px;padding:0 17px;background:#904933;color:#fff}
+.xd-devices .xd-cancel{padding:0 14px}
+@media(max-width:360px){.xd-devices{padding-inline:13px}.xd-devices .xd-devices-toggle{gap:5px}.xd-devices-toggle small{font-size:11px}}
 </style>
 </head>
 <body>
