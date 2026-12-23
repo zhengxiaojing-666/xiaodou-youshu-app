@@ -14,7 +14,7 @@
   <link rel="manifest" href="/xiaodou-youshu-app/manifest.webmanifest" />
   <link rel="icon" href="/xiaodou-youshu-app/icon-192.png" sizes="192x192" type="image/png" />
   <link rel="apple-touch-icon" href="/xiaodou-youshu-app/apple-touch-icon.png" />
-  <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-rejoin-v1.js"></script>
+  <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-recovery-v1.js"></script>
   <link rel="stylesheet" crossorigin href="/xiaodou-youshu-app/assets/index-BIhmdaU4.css">
   <style id="mobile-input-fix">
     html, body { max-width: 100%; overflow-x: hidden; }
@@ -104,6 +104,29 @@
 .proof-view span{bottom:calc(16px + env(safe-area-inset-bottom))}
 .proof-error{color:#954b3a;font-size:14px}
 @media(max-width:360px){.proof-sheet{padding-inline:16px}.proof-filters button{padding-inline:8px}.proof-open{font-size:12px;gap:5px}}
+</style>
+<style id="xd-recovery">
+.app.welcome{padding-top:clamp(26px,7vh,62px)}
+.app.welcome .welcome-card{margin-top:16px}
+.xd-recovery{margin:22px 0 0;text-align:left;padding:20px;min-width:0}
+.xd-recovery-title,.xd-recovery-actions{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.xd-recovery-title strong{font-size:17px;font-weight:600}
+.xd-recovery-title span{border-radius:13px;background:#edf3e8;color:#52684e;padding:5px 9px;font-size:12px}
+.xd-recovery p,.xd-recovery [role=status]{font-size:13px;line-height:1.7;color:#7b6661;margin:10px 0 14px}
+.xd-recovery-form label{display:block;font-size:13px;color:#735648}
+.xd-recovery-form input{display:block;width:100%;min-width:0;font-size:16px;color:#51464a;border:1px solid #ead9d4;border-radius:12px;background:#fffaf7;padding:13px;margin:8px 0 14px;outline-color:#d99580}
+.xd-recovery .primary,.xd-recovery .xd-copy{width:100%}
+.xd-recovery button{min-height:44px}
+.xd-copy,.xd-link{border:0;font-size:14px;font-weight:500}
+.xd-copy{background:#e8f0e1;color:#435b41;padding:12px;border-radius:14px}
+.xd-link{background:transparent;padding:8px 0;color:#76594f;font-size:13px}
+.xd-recovery-actions{margin:5px 0 -6px}
+.xd-recovery-actions+.xd-recovery-form{border-top:1px solid #ecdcd4;padding-top:16px;margin-top:12px}
+.xd-code{background:#fdf5ed;padding:12px 14px;border-radius:14px;text-align:center}
+.xd-code small{font-size:12px;color:#76594f}
+.xd-code code{font-size:17px;display:block;line-height:1.65;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;margin:10px 0}
+.xd-recovery button:disabled{opacity:.6}
+.xd-recovery [role=alert]{margin-top:12px;line-height:1.6}
 </style>
 </head>
 <body>
