@@ -14,7 +14,7 @@
   <link rel="manifest" href="/xiaodou-youshu-app/manifest.webmanifest" />
   <link rel="icon" href="/xiaodou-youshu-app/icon-192.png" sizes="192x192" type="image/png" />
   <link rel="apple-touch-icon" href="/xiaodou-youshu-app/apple-touch-icon.png" />
-  <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-CBW_xzgM.js"></script>
+  <script type="module" crossorigin src="/xiaodou-youshu-app/assets/index-proof-v1.js"></script>
   <link rel="stylesheet" crossorigin href="/xiaodou-youshu-app/assets/index-BIhmdaU4.css">
   <style id="mobile-input-fix">
     html, body { max-width: 100%; overflow-x: hidden; }
@@ -55,6 +55,38 @@
       }
     } catch {}
   </script>
+<style id="proof-styles">
+.proof-record .record-bottom span{overflow-wrap:anywhere}
+.proof-open,.proof-soft,.proof-link,.proof-delete,.proof-filters button{border:0;border-radius:20px;font-size:13px;background:none;padding:9px 13px;color:#735648;min-height:40px}
+.proof-open{flex-shrink:0;color:#50664b;background:#edf3e8;font-weight:600}
+.proof-done .record-main{color:#897b7b}
+.proof-done .record-main strong,.proof-done .record-main b{text-decoration:line-through;text-decoration-color:#b29d93aa;text-decoration-thickness:1px}
+.proof-done .proof-open{background:none;color:#546c51}
+.proof-filters{display:flex;flex-wrap:wrap;gap:3px;margin:-5px 0 12px}
+.proof-filters button{padding:7px 11px}
+.proof-filters button[aria-pressed=true]{background:#e4eddc;color:#455f40;font-weight:600}
+.proof-overlay{z-index:20}
+.proof-sheet{grid-template-columns:minmax(0,1fr);gap:14px;overflow-wrap:anywhere;scroll-padding-block:16px}
+.proof-sheet .sheet-head button{min-width:44px;min-height:44px}
+.proof-sheet button:disabled{opacity:.65}
+.proof-sheet textarea{display:block;box-sizing:border-box;resize:vertical;color:inherit;background:#fff;border:1px solid #ead9d4;font-family:inherit;font-size:16px;font-weight:400;line-height:1.55;border-radius:14px;margin-top:9px;width:100%;padding:12px;outline-color:#d99580}
+.proof-card{background:#f6eae2;border-radius:16px;padding:14px 16px;font-size:15px}
+.proof-card div,.proof-tools small{font-size:12px;color:#786561;margin-top:6px}
+.proof-text{white-space:pre-wrap;font-size:16px;line-height:1.6}
+.proof-tools,.proof-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.proof-tools small{width:100%;line-height:1.6}
+.proof-soft{background:#e3eddd;color:#465e42;padding-inline:18px;font-weight:600}
+.proof-link{margin-left:auto}
+.proof-delete{color:#886f6b;justify-self:center;font-size:12px}
+.proof-thumb{position:relative;background:#f5eee9;border:0;border-radius:14px;padding:0;overflow:hidden}
+.proof-thumb img{display:block;width:100%;height:160px;object-fit:contain}
+.proof-view{display:flex;position:fixed;inset:0;background:#251e20ee;border:0;align-items:center;justify-content:center;z-index:30;padding:0}
+.proof-view img{width:100%;max-height:100%;object-fit:contain}
+.proof-thumb span,.proof-view span{position:absolute;right:12px;bottom:12px;border-radius:18px;background:#392f32b8;color:white;font-size:12px;padding:6px 10px}
+.proof-view span{bottom:calc(16px + env(safe-area-inset-bottom))}
+.proof-error{color:#954b3a;font-size:14px}
+@media(max-width:360px){.proof-sheet{padding-inline:16px}.proof-filters button{padding-inline:8px}.proof-open{font-size:12px;padding-inline:9px}}
+</style>
 </head>
 <body>
   <div id="root"></div>
